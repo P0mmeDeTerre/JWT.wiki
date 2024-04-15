@@ -123,8 +123,8 @@ If your JSON is
   ]
 } `
 
-If you want to get all users, the `Fields` will be [data]
+If you want to get all users, the `Fields` will be `[data]`
 
-If you want to get the second user, the `Fields` will be [data][1]
+If you want to get the second user, the `Fields` will be `[data][1]`
 
-If you want to get the first user name, the `Fields` will be [data][0][UserName]
+If you want to get the first user name, the `Fields` will be `[data][0][UserName]`
