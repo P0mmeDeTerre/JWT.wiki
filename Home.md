@@ -128,3 +128,7 @@ If you want to get all users, the `Fields` will be `[data]`
 If you want to get the second user, the `Fields` will be `[data][1]`
 
 If you want to get the first user name, the `Fields` will be `[data][0][UserName]`
+
+
+If the last field is an array, each object will be in a separate element of the array.
+For example, "user1" would be in array[0], "user2" in array[1], and so on.
