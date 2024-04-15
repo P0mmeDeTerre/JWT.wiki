@@ -109,6 +109,9 @@ Once you send your request, the response is in JSON format, which can be difficu
 
 You can Call the `Parse JsonString To Value` to get a value from a field
 
+![image](https://github.com/P0mmeDeTerre/JWT/assets/63980206/196a6d03-d018-4418-8a1e-261be161178f)
+
+
 Example : 
 If your JSON is 
 
@@ -120,4 +123,8 @@ If your JSON is
   ]
 }
 
+If you want to get all users, the `Fields` will be [data]
 
+If you want to get the second user, the `Fields` will be [data][1]
+
+If you want to get the first user name, the `Fields` will be [data][0][UserName]
