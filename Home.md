@@ -15,6 +15,9 @@ You can obtain a reference to the last initialized JWT by calling the `JWT` node
 
 To generate a Json Web Token, call the `Generate JWT` node
 
+![image](https://github.com/P0mmeDeTerre/JWT/assets/63980206/d70059e2-c34d-40e0-9d84-e8ed64083259)
+
+
 ### Payload
 
 Current time ('iat') and expiration time ('exp') are added by default when generating JWT
@@ -60,3 +63,11 @@ You can encode your secret key in Base64 if you want
 Verify if the token is valid
 
 `Hash Algorithm` and `Encode Secret Key Base64` must be the same as the given token
+
+![image](https://github.com/P0mmeDeTerre/JWT/assets/63980206/ffed32ab-01bd-4ceb-af09-6419d5108ed2)
+
+## Is Token Expired
+
+if the 'exp' (expiration time) is lower than the current time, the token is expired
+
+![image](https://github.com/P0mmeDeTerre/JWT/assets/63980206/8515fbc5-758d-43dc-82af-9dcde6d9f644)
