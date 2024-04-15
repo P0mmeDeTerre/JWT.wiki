@@ -31,3 +31,21 @@ The node allows you to add your customs informations to the payload
 The node allows you to add your customs informations to the header
 
 
+### Validity
+
+Validity must be 1 or higher, if not the token won't be valid
+
+### Hash Algorithm
+
+List of algorithm
+
+- 	SHA3-256
+-	SHA-256
+-	SHA3-512
+-	SHA-512
+-	SHA-1
+-	MD5
+-	SHA3-224
+-	SHA-224
+-	SHA3-384
+-	SHA-384
