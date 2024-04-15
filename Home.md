@@ -71,3 +71,39 @@ Verify if the token is valid
 if the 'exp' (expiration time) is lower than the current time, the token is expired
 
 ![image](https://github.com/P0mmeDeTerre/JWT/assets/63980206/8515fbc5-758d-43dc-82af-9dcde6d9f644)
+
+# Send Request (Async)
+
+Call the `Send Request` (Async) node to send an HTTP/HTTPS request to your API / Server
+
+/!\ IF YOU WANT TO AVOID ANY 'LAG' WHILE SENDING THE REQUEST, YOU MUST CALL THE ASYNC VERSION OF THE FUNCTION 
+
+![image](https://github.com/P0mmeDeTerre/JWT/assets/63980206/c2680139-5c93-4f9e-838b-80576877ee42)
+
+## Request Type
+
+- `GET`
+- `POST`
+- `PUT`
+- `DELETE`
+- `PATCH`
+- `HEAD`
+- `OPTIONS`
+
+## Callback
+The `Callback` pin must be link to a cutom event if you want to get the response from the server
+
+### Response
+The `FString` Response pin is the server's reponse
+The `Int`Code pin is the `Curl` response code
+
+#### Parse Curl Code To String
+This node is usefull to translate the Curl Code into the error
+
+for example the Curl Code 0 will return All fine. Proceed as usual.
+
+![image](https://github.com/P0mmeDeTerre/JWT/assets/63980206/90334676-01c7-4011-9a43-d55d3ee80a6b)
+
+
+
+
