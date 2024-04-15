@@ -23,7 +23,9 @@ The node allows you to add your customs informations to the payload
 
 ### Header
 'typ' and 'alg' are added by default when generating JWT
+
 'typ' will always have the value 'JWT'
+
 'alg' will have the selected hash algorithm
 
 The node allows you to add your customs informations to the header
