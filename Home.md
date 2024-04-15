@@ -1,1 +1,1 @@
-Welcome to the JWT wiki!
+# Init JWT
