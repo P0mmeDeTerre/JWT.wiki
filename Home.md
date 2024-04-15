@@ -104,6 +104,20 @@ for example the Curl Code 0 will return All fine. Proceed as usual.
 
 ![image](https://github.com/P0mmeDeTerre/JWT/assets/63980206/90334676-01c7-4011-9a43-d55d3ee80a6b)
 
+### Parse JsonString To Value
+Once you send your request, the response is in JSON format, which can be difficult to use.
 
+You can Call the `Parse JsonString To Value` to get a value from a field
+
+Example : 
+If your JSON is 
+
+{
+  "data" : 
+  [
+    {"UserId" : 0, "UserName" : "Hello"},
+    {"UserId" : 2, "UserName" : "World"}
+  ]
+}
 
 
