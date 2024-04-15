@@ -37,15 +37,26 @@ Validity must be 1 or higher, if not the token won't be valid
 
 ### Hash Algorithm
 
-List of algorithm
+List of algorithm availible
 
-- 	SHA3-256
--	SHA-256
--	SHA3-512
--	SHA-512
--	SHA-1
--	MD5
--	SHA3-224
--	SHA-224
--	SHA3-384
--	SHA-384
+- 	`SHA3-256`
+-	`SHA-256`
+-	`SHA3-512`
+-	`SHA-512`
+-	`SHA-1`
+-	`MD5`
+-	`SHA3-224`
+-	`SHA-224`
+-	`SHA3-384`
+-	`SHA-384`
+
+
+### Encode Secret Key Base64
+
+You can encode your secret key in Base64 if you want
+
+## Verify Token
+
+Verify if the token is valid
+
+`Hash Algorithm` and `Encode Secret Key Base64` must be the same as the given token
