@@ -74,9 +74,10 @@ if the 'exp' (expiration time) is lower than the current time, the token is expi
 
 # Send Request (Async)
 
-Call the `Send Request` (Async) node to send an HTTP/HTTPS request to your API / Server
+Call the `Send Request` (Async) node to send an HTTP/*HTTPS request to your API / Server
 
 /!\ IF YOU WANT TO AVOID ANY 'LAG' WHILE SENDING THE REQUEST, YOU MUST CALL THE ASYNC VERSION OF THE FUNCTION 
+/!\ HTTPS requests will only work if you disable the SSL verification. this will skip the SSL CERTIFICAT VERIFICATION.
 
 ![image](https://github.com/P0mmeDeTerre/JWT/assets/63980206/c2680139-5c93-4f9e-838b-80576877ee42)
 
@@ -88,7 +89,14 @@ Call the `Send Request` (Async) node to send an HTTP/HTTPS request to your API /
 - `DELETE`
 - `PATCH`
 - `HEAD`
-- `OPTIONS`
+- `OPTIONS`µ
+
+## Debug
+Will only works if the project is launch in debug mode
+
+Logs from Curl will be shown in the cosole
+![image](https://github.com/P0mmeDeTerre/JWT/assets/63980206/8c860694-b891-4fc8-ad4f-71e875c0eb5f)
+
 
 ## Callback
 The `Callback` pin must be link to a cutom event if you want to get the response from the server
